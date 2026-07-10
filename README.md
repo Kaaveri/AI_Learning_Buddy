@@ -14,7 +14,9 @@ An AI-powered learning assistant for Python Programming built using Streamlit an
 - Revision notes
 - Learning history
 
-## Tech Stack
+##Use directly on:https://ailearningbuddy.streamlit.app/
+
+##Tech Stack
 
 - Python
 - Streamlit
@@ -29,7 +31,6 @@ An AI-powered learning assistant for Python Programming built using Streamlit an
 
 ```bash
 pip install -r requirements.txt
-
 Create a .env file
 GOOGLE_API_KEY=YOUR_API_KEY
 
